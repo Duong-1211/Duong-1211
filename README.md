@@ -1,3 +1,9 @@
+# Duong Nguyen Quy
+
+Hanoi University of Science and Technology  
+[dongphohoi@gmail.com](mailto:dongphohoi@gmail.com)
+
+<!--
 - 👋 Hi, I’m @Duong-1211
 - 👀 I’m interested in ...
 - 🌱 I’m currently learning ...
@@ -5,6 +11,7 @@
 - 📫 How to reach me ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+-->
 
 <!---
 Duong-1211/Duong-1211 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
